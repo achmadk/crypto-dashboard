@@ -1,0 +1,14 @@
+{
+  "project": "coingecko-sse-nextjs",
+  "version": "0.1.0",
+  "framework": "nextjs",
+  "language": "typescript",
+  "styling": "tailwind",
+  "visualization": "react-konva",
+  "created": "2026-04-18",
+  "preferences": {
+    "eslint": true,
+    "prettier": true,
+    "typescript": "strict"
+  }
+}
